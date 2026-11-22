@@ -3,7 +3,7 @@
 A locked-down, kid-friendly launcher for macOS, shipped as **one script** (`kid.sh`).
 It builds a small native kiosk app, starts it at login, and keeps kids inside a safe browser plus a set of learning apps. Only a parent (or teacher) password lets anyone leave.
 
-**Current version: 1.2 beta-4** (the main release, the newest non-beta, is 1.1.2.2)
+**Current version: 1.2** (the main release)
 
 ## Install
 
@@ -51,12 +51,21 @@ First run: create the parent password, choose **Parent** or **Teacher** mode, an
 - Settings, logs and allow lists: `~/.kidlauncher` (`allowlist.txt`, `allowed-extra.txt`, `blocked-extra.txt`, `blocked-words.txt`, `roster.txt`)
 - Backups and reports: `~/Kid Zone Backups`
 
+## 1.2 (main release)
+
+Everything from 1.2 beta-1 to beta-4, now stable, plus:
+
+- **Game-style learning, like a little tycoon game.** Two new games with customers, a money counter and a delivery truck: **🧁 Cupcake Shop** (Math: customers order in halves, thirds and quarters, you type how many whole cupcakes and pick the flavor) and **🪧 Sign Shop** (Reading: hear a word, spell it on the keypad, get paid; Easy, Medium and Hard words come from the 12,000 word bank). Quick answers earn a $2 tip, and the shop grows from Cart to Shop, Bakery and Factory as you earn. Both are original games, hidden when the parent turns games off.
+- **Every one of the 46 quiz games is now a real game, not a quiz.** 14 have their own hand-made rules (Cookie Party shares cookies, Column Crane adds digit by digit, Vault Cracker spins dials, Number Line Darts, Block Builder, Lemonade Change, Fence the Dog Yard, Set the Clock, Pizza Shop, Piggy Bank Count, Bead Necklace, Word Rescue, Letter Hunt, Even-Odd Factory). The other 32 each get their own name, characters and goal on 9 game types: falling answers and rising balloons, whack-a-mole, race, monster fight, river hop, mountain climb, lightning round, fishing and card matching. Right answers earn money, shared with Cupcake Shop and Sign Shop, and you can play again after winning or losing.
+- Highlights of the betas: Kid Zone look for every pop-up and the parent menu, Updates in launcher Settings, teacher dashboard with live screen view and remote control, Laptop pair, birthday picker, mp3 and HTML in Files, TeachHub and First in Math for every student, 12,000 word bank, beta update fix.
+
 ## 1.2 beta-4 (beta)
 
 Based on 1.2 beta-3.
 
+- **Login screen fix:** the screen could break (a half-drawn pill-shaped bar and no sign-in) because the word-level setting used browser storage that the Mac app blocks. It is now wrapped safely. The word bank was also cleaned of curse words, slurs and grown-up words.
 - **Beta update fix:** `-updatebeta`, the launcher's Check for updates and `-downgrade` now read release names like "1.2 beta 4" correctly, so betas show up in the list and a beta is no longer mistaken for the older 1.2 (which reinstalled the same version).
-- **12,000 word bank** (`words.json`, 4,000 Easy / 4,000 Medium / 4,000 Hard: 3-5, 6-7, 8-12 letters). Word Scramble and Listen & Spell have Easy/Medium/Hard buttons; Spelling Star levels 1-3 use the same lists. The list is built into `kid.sh` and also written to `words.json` in the app folder.
+- **12,000 word bank** (`words.json`, about 4,000 Easy / Medium / Hard each, cleaned of curse words, slurs and grown-up words: 3-5, 6-7, 8-12 letters). Word Scramble and Listen & Spell have Easy/Medium/Hard buttons; Spelling Star levels 1-3 use the same lists. The list is built into `kid.sh` and also written to `words.json` in the app folder.
 
 ## 1.2 beta-3 (beta)
 
@@ -88,7 +97,7 @@ Based on 1.1.2.2. Betas are never installed automatically.
 - **Apple web filter option is off by default.** Tick "Turn on the Apple web filter option" before "Put config in Settings" works; the button also warns that the profile covers every account on the Mac.
 - The script is called `kid.sh` everywhere (the old `kidzone.sh` name is gone from the help text).
 
-## 1.1.2.2 (main release)
+## 1.1.2.2
 
 - **Photos can always be closed.** The video player no longer has full-screen or picture-in-picture buttons (they could trap the screen), Esc closes it, and the Close button is bigger. The picture viewer now closes from a ✖ in the top-right corner, from a click on the dark background, from the Close button, or with Esc.
 
@@ -313,3 +322,4 @@ The launcher Settings has an **Updates** tile (parent password needed) with a **
 - The Swift code compiles on your Mac when you run the script. If it fails, read `~/.kidlauncher/build.log`.
 - macOS asks for camera and microphone permission the first time (and may ask again after a rebuild).
 - A determined adult can always leave with the parent password; kids cannot.
+
